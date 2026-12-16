@@ -1,0 +1,101 @@
+CAPSTONE: TRAINING MANAGEMENT SYSTEM
+
+1. PROBLEM STATEMENT
+
+Develop a Training Management System that stores and manages learner
+details, trainer information, courses, enrolments, and assessment
+results.
+
+The system should support efficient learner searching, sorting,
+duplicate detection, relationship tracking, and analysis of
+consecutive assessment scores.
+
+It should help training staff find learner records, identify
+duplicate learner IDs, view relationships between learners and
+courses, and calculate assessment summaries.
+
+2. ENTITY LIST
+
+Learner
+- learnerID
+- learnerName
+- email
+- department
+
+Trainer
+- trainerID
+- trainerName
+- specialization
+
+Course
+- courseID
+- courseName
+- duration
+
+Enrolment
+- enrolmentID
+- learnerID
+- courseID
+- enrolmentDate
+- status
+
+Assessment
+- assessmentID
+- learnerID
+- courseID
+- score
+- assessmentDate
+
+3. DATA-STRUCTURE DECISIONS
+
+Array
+Use to store and process a list of learner records or assessment
+scores sequentially.
+
+Binary Search Tree
+Use to maintain learner records ordered by learner ID and support
+searching. A balanced tree provides better search performance.
+
+Hash Set
+Use to detect duplicate learner IDs efficiently.
+
+Hash Map
+Use to find learner details using learner ID as the key.
+
+Graph – Adjacency List
+Use to represent relationships between learners, courses, trainers,
+or shared project groups. An adjacency list stores the connections
+that actually exist.
+
+Queue
+Use in Breadth-First Search and level-order tree traversal to process
+items in first-in, first-out order.
+
+Sliding Window
+Use as an algorithmic technique to analyse consecutive assessment
+scores, such as finding the highest total across k assessments.
+Sliding Window is an algorithmic pattern, not a data structure.
+
+4. SUMMARY OF THE FIVE PROBLEMS
+
+1. BST Search
+   Algorithm: Binary Search Tree Search
+   Data structure: Binary Search Tree
+
+2. Level Order Traversal
+   Algorithm: Breadth-First / Level Order Traversal
+   Data structures: Binary Tree and Queue
+
+3. Duplicate Detection
+   Algorithm: Hash-based Duplicate Detection
+   Data structure: Hash Set
+
+4. Path Checking
+   Algorithm: Breadth-First Search (BFS)
+   Data structures: Graph, Queue, and Visited Set
+
+5. Maximum Consecutive Score
+   Algorithm: Fixed-Size Sliding Window
+   Data structure: Array
+
+
