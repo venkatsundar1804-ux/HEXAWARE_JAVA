@@ -1,0 +1,187 @@
+SET 3 - COMPLEXITY AND DATA-STRUCTURE NOTE
+============================================================
+
+
+TASK 1: SEARCHING
+------------------------------------------------------------
+
+1. Linear Search
+
+   Best Time       : O(1)
+   Average Time    : O(n)
+   Worst Time      : O(n)
+   Extra Space     : O(1)
+
+   Why this choice:
+   Used as a simple baseline for searching records.
+
+
+2. Binary Search
+
+   Best Time       : O(1)
+   Average Time    : O(log n)
+   Worst Time      : O(log n)
+   Extra Space     : O(1)
+
+   Why this choice:
+   Records are sorted by patient ID, making binary search efficient.
+
+
+TASK 2: SORTING
+------------------------------------------------------------
+
+1. Selection Sort
+
+   Best Time       : O(n^2)
+   Average Time    : O(n^2)
+   Worst Time      : O(n^2)
+   Extra Space     : O(1)
+
+   Why this choice:
+   Performs very few swaps (at most n-1 swaps).
+
+
+2. Quick Sort
+
+   Best Time       : O(n log n)
+   Average Time    : O(n log n)
+   Worst Time      : O(n^2)
+   Extra Space     : O(log n) average
+
+   Why this choice:
+   Much faster for large lists on average.
+
+
+TASK 3: DOUBLE BOOKING DETECTION
+------------------------------------------------------------
+
+1. HashSet Double Booking Detection
+
+   Best Time       : O(n)
+   Average Time    : O(n)
+   Worst Time      : Can be worse if many keys collide
+   Extra Space     : O(n)
+
+   Why this choice:
+   HashSet helps identify duplicate booking keys efficiently.
+   A normal list scan would require O(n^2) time.
+
+
+TASK 4: QUEUE AND STACK
+------------------------------------------------------------
+
+1. Queue (Array)
+
+   Best Time       : O(1)
+   Average Time    : O(1)
+   Worst Time      : O(1)
+   Extra Space     : O(n)
+
+   Why this choice:
+   Walk-in patients are served in arrival order.
+   It follows FIFO (First In, First Out).
+
+
+2. Stack (Array)
+
+   Best Time       : O(1)
+   Average Time    : O(1)
+   Worst Time      : O(1)
+   Extra Space     : O(n)
+
+   Why this choice:
+   The latest viewed record comes first.
+   It follows LIFO (Last In, First Out).
+
+
+TASK 5: INTERVAL SCHEDULING
+------------------------------------------------------------
+
+1. Dynamic Programming - Interval Scheduling
+
+   Best Time       : O(n)
+   Average Time    : O(n^2)
+   Worst Time      : O(n^2)
+   Extra Space     : O(n)
+
+   Why this choice:
+   Finds the maximum number of compatible appointment slots.
+   Slots are already sorted by their ending time.
+
+
+2. Greedy Algorithm (Including Sorting)
+
+   Best Time       : O(n log n)
+   Average Time    : O(n log n)
+   Worst Time      : O(n log n)
+   Extra Space     : O(n)
+
+   Why this choice:
+   Selects appointments based on earliest finishing time.
+   It gives an optimal result when intervals are sorted by end time.
+
+
+QUICK EXPLANATION OF TIME COMPLEXITY
+============================================================
+
+O(1)       - Constant Time
+             Execution time does not grow with input size.
+
+O(log n)   - Logarithmic Time
+             Search space is repeatedly reduced.
+
+O(n)       - Linear Time
+             Every element may need to be checked.
+
+O(n log n) - Linearithmic Time
+             Common in efficient sorting algorithms.
+
+O(n^2)     - Quadratic Time
+             Work can grow with the square of input size.
+
+
+VARIABLE MEANINGS
+============================================================
+
+n = Total number of records or elements.
+
+
+IMPORTANT POINTS FOR TECHNICAL REVIEW
+============================================================
+
+1. Linear Search:
+   Checks records one by one.
+
+2. Binary Search:
+   Searches efficiently using sorted patient IDs.
+
+3. Selection Sort:
+   Finds the smallest or largest element and places it
+   in its correct position.
+
+4. Quick Sort:
+   Uses Divide and Conquer by selecting a pivot and
+   partitioning the array.
+
+5. HashSet:
+   Stores unique values and helps detect duplicate bookings.
+
+6. Queue:
+   Follows FIFO (First In, First Out).
+   Useful for serving walk-in patients in order.
+
+7. Stack:
+   Follows LIFO (Last In, First Out).
+   Useful for accessing the latest viewed record first.
+
+8. Dynamic Programming:
+   Solves smaller subproblems and stores their results
+   to find the maximum number of compatible appointments.
+
+9. Greedy Algorithm:
+   Selects the appointment that finishes earliest,
+   allowing more appointments to fit into the schedule.
+
+
+END OF SET 3 COMPLEXITY AND DATA-STRUCTURE NOTE
+============================================================

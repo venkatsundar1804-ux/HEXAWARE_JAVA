@@ -1,0 +1,186 @@
+SET 1 - COMPLEXITY AND DATA-STRUCTURE NOTE
+============================================================
+
+
+TASK 1: SEARCHING
+------------------------------------------------------------
+
+1. Linear Search
+
+   Best Time       : O(1)
+   Average Time    : O(n)
+   Worst Time      : O(n)
+   Extra Space     : O(1)
+
+   Why this choice:
+   Works on unsorted data.
+
+
+2. Binary Search
+
+   Best Time       : O(1)
+   Average Time    : O(log n)
+   Worst Time      : O(log n)
+   Extra Space     : O(1)
+
+   Why this choice:
+   Fast searching method, but data must be sorted by ID.
+
+
+TASK 2: SORTING
+------------------------------------------------------------
+
+1. Bubble Sort
+
+   Best Time       : O(n^2)
+   Average Time    : O(n^2)
+   Worst Time      : O(n^2)
+   Extra Space     : O(1)
+
+   Why this choice:
+   Easiest O(n^2) sorting algorithm to understand and trace.
+
+
+2. Merge Sort
+
+   Best Time       : O(n log n)
+   Average Time    : O(n log n)
+   Worst Time      : O(n log n)
+   Extra Space     : O(n)
+
+   Why this choice:
+   Guaranteed efficient sorting time and stable sorting.
+
+
+3. Arrays.sort() - Objects
+
+   Best Time       : O(n)
+   Average Time    : O(n log n)
+   Worst Time      : O(n log n)
+   Extra Space     : Up to O(n)
+
+   Why this choice:
+   Java's built-in sorting method used as a baseline.
+
+
+TASK 3: DUPLICATE DETECTION
+------------------------------------------------------------
+
+1. HashSet Duplicate Detection
+
+   Best Time       : O(n)
+   Average Time    : O(n)
+   Worst Time      : Can be worse if many keys collide
+   Extra Space     : O(n)
+
+   Why this choice:
+   Provides an average constant-time membership check.
+
+
+TASK 4: STACK AND QUEUE
+------------------------------------------------------------
+
+1. Stack - Push and Pop
+
+   Best Time       : O(1)
+   Average Time    : O(1)
+   Worst Time      : O(1)
+   Extra Space     : O(n)
+
+   Why this choice:
+   Undo operations need Last In, First Out (LIFO).
+
+
+2. Queue - Add and Remove
+
+   Best Time       : O(1)
+   Average Time    : O(1)
+   Worst Time      : O(1)
+   Extra Space     : O(n)
+
+   Why this choice:
+   Dispatch operations need First In, First Out (FIFO).
+
+
+TASK 5: COIN CHANGE
+------------------------------------------------------------
+
+1. Greedy Algorithm (k coin types)
+
+   Best Time       : O(k)
+   Average Time    : O(k)
+   Worst Time      : O(k)
+   Extra Space     : O(1)
+
+   Why this choice:
+   Fast algorithm, but it does not always find the optimal answer.
+
+
+2. Dynamic Programming (Amount A)
+
+   Best Time       : O(A x k)
+   Average Time    : O(A x k)
+   Worst Time      : O(A x k)
+   Extra Space     : O(A)
+
+   Why this choice:
+   Finds the minimum number of coins when a solution exists.
+
+
+QUICK EXPLANATION OF TIME COMPLEXITY
+============================================================
+
+O(1)       - Constant Time
+             Execution time does not grow with input size.
+
+O(log n)   - Logarithmic Time
+             Search space is repeatedly reduced.
+
+O(n)       - Linear Time
+             Execution time grows with the number of elements.
+
+O(n log n) - Linearithmic Time
+             Commonly used in efficient sorting algorithms.
+
+O(n^2)     - Quadratic Time
+             Execution time can grow with the square of input size.
+
+
+VARIABLE MEANINGS
+============================================================
+
+n = Number of input elements.
+
+k = Number of different coin types.
+
+A = Target amount in the coin-change problem.
+
+
+IMPORTANT POINTS TO REMEMBER
+============================================================
+
+1. Binary Search requires sorted data.
+
+2. Bubble Sort is easy to understand but inefficient for
+   large datasets.
+
+3. Merge Sort uses extra memory but provides guaranteed
+   O(n log n) sorting time.
+
+4. HashSet helps identify duplicate elements efficiently.
+
+5. Stack follows LIFO:
+   Last In, First Out.
+
+6. Queue follows FIFO:
+   First In, First Out.
+
+7. Greedy chooses the largest possible coin at each step,
+   but it may not always produce the minimum number of coins.
+
+8. Dynamic Programming checks smaller amounts and uses
+   their results to find the optimal solution.
+
+
+END OF SET 1 COMPLEXITY AND DATA-STRUCTURE NOTE
+============================================================

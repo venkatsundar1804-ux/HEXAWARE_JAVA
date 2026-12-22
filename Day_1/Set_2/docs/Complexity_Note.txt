@@ -1,0 +1,188 @@
+SET 2 - COMPLEXITY AND DATA-STRUCTURE NOTE
+============================================================
+
+
+TASK 1: SEARCHING
+------------------------------------------------------------
+
+1. Binary Search
+
+   Best Time       : O(1)
+   Average Time    : O(log n)
+   Worst Time      : O(log n)
+   Extra Space     : O(1)
+
+   Why this choice:
+   IDs are already sorted, so binary search is efficient.
+
+
+2. Linear Search
+
+   Best Time       : O(1)
+   Average Time    : O(n)
+   Worst Time      : O(n)
+   Extra Space     : O(1)
+
+   Why this choice:
+   Used as a simple baseline for comparison.
+
+
+TASK 2: SORTING
+------------------------------------------------------------
+
+1. Insertion Sort
+
+   Best Time       : O(n)
+   Average Time    : O(n^2)
+   Worst Time      : O(n^2)
+   Extra Space     : O(1)
+
+   Why this choice:
+   Stable sorting algorithm and suitable for short statements.
+
+
+2. Merge Sort
+
+   Best Time       : O(n log n)
+   Average Time    : O(n log n)
+   Worst Time      : O(n log n)
+   Extra Space     : O(n)
+
+   Why this choice:
+   Stable sorting algorithm and suitable for large datasets.
+
+
+TASK 3: HASHMAP GROUPING
+------------------------------------------------------------
+
+1. HashMap Grouping
+
+   Input           : n records
+   Group Size      : m records per key
+
+   Best Time       : O(n)
+   Average Time    : O(n x m)
+   Worst Time      : O(n^2)
+   Extra Space     : O(n)
+
+   Why this choice:
+   Only records having the same key are compared.
+   The number of records per key (m) is very small here.
+
+
+TASK 4: QUEUE AND STACK
+------------------------------------------------------------
+
+1. Queue - Add and Remove
+
+   Best Time       : O(1)
+   Average Time    : O(1)
+   Worst Time      : O(1)
+   Extra Space     : O(n)
+
+   Why this choice:
+   Review backlog follows First In, First Out (FIFO).
+
+
+2. Stack - Push and Pop
+
+   Best Time       : O(1)
+   Average Time    : O(1)
+   Worst Time      : O(1)
+   Extra Space     : O(n)
+
+   Why this choice:
+   The latest adjustment must be reversed first.
+   It follows Last In, First Out (LIFO).
+
+
+TASK 5: DIVIDE AND CONQUER
+------------------------------------------------------------
+
+1. Divide and Conquer - Minimum and Maximum
+
+   Best Time       : O(n)
+   Average Time    : O(n)
+   Worst Time      : O(n)
+   Extra Space     : O(log n)
+
+   Why this choice:
+   Uses the required Divide and Conquer technique.
+   Divides the data into smaller parts to find minimum
+   and maximum values.
+
+
+2. Brute Force Scan
+
+   Best Time       : O(n)
+   Average Time    : O(n)
+   Worst Time      : O(n)
+   Extra Space     : O(1)
+
+   Why this choice:
+   Simple baseline approach that scans all elements.
+
+
+QUICK EXPLANATION OF TIME COMPLEXITY
+============================================================
+
+O(1)       - Constant Time
+             Execution time does not grow with input size.
+
+O(log n)   - Logarithmic Time
+             Problem size is repeatedly reduced.
+
+O(n)       - Linear Time
+             Every element may need to be checked.
+
+O(n log n) - Linearithmic Time
+             Common in efficient sorting algorithms.
+
+O(n^2)     - Quadratic Time
+             Work can grow with the square of input size.
+
+
+VARIABLE MEANINGS
+============================================================
+
+n = Total number of input records or elements.
+
+m = Number of records belonging to the same key.
+
+log n = Logarithmic growth based on input size.
+
+
+IMPORTANT POINTS FOR TECHNICAL REVIEW
+============================================================
+
+1. Binary Search:
+   Requires sorted IDs and repeatedly divides the search range.
+
+2. Linear Search:
+   Checks elements one by one.
+
+3. Insertion Sort:
+   Takes one element and inserts it into its correct position.
+
+4. Merge Sort:
+   Uses Divide and Conquer to divide and merge data.
+
+5. HashMap:
+   Stores data in key-value pairs and helps group records.
+
+6. Queue:
+   Follows FIFO (First In, First Out).
+
+7. Stack:
+   Follows LIFO (Last In, First Out).
+
+8. Divide and Conquer:
+   Divides a problem into smaller subproblems and combines
+   their results.
+
+9. Brute Force:
+   Checks elements directly without using a complex approach.
+
+
+END OF SET 2 COMPLEXITY AND DATA-STRUCTURE NOTE
+============================================================

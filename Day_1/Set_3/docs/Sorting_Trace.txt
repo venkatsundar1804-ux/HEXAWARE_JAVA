@@ -1,0 +1,34 @@
+SET 3 - SELECTION SORT TRACE
+
+Each key = urgency x 100 + arrival order.
+Example: 102 means urgency 1, second to arrive.
+Smaller key is seen first.
+
+INPUT:
+305, 102, 204, 101, 203
+
+SELECTION SORT (ASCENDING ORDER)
+
+Pass 1:
+Smallest in unsorted part: 101
+Array after swap: 101, 102, 204, 305, 203
+
+Pass 2:
+Smallest in unsorted part: 102 (already in place)
+Array after swap: 101, 102, 204, 305, 203
+
+Pass 3:
+Smallest in unsorted part: 203
+Array after swap: 101, 102, 203, 305, 204
+
+Pass 4:
+Smallest in unsorted part: 204
+Array after swap: 101, 102, 203, 204, 305
+
+FINAL SORTED ARRAY:
+101, 102, 203, 204, 305
+
+CONCLUSION:
+Selection sort repeatedly finds the smallest element
+in the unsorted part and places it in the correct position.
+After each pass, the sorted portion grows by one element.

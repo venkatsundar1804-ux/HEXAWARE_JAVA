@@ -1,0 +1,84 @@
+SET 1 - PAPER TRACE (DESCENDING ORDER)
+============================================================
+
+INPUT ARRAY:
+------------------------------------------------------------
+20, 60, 10, 80, 40, 90, 30, 70
+
+Sorting Order: DESCENDING (Largest to Smallest)
+
+
+TASK 1: BUBBLE SORT
+============================================================
+
+Rule:
+Compare two adjacent numbers.
+If the left number is smaller than the right number,
+swap their positions.
+
+Pass 1:
+------------------------------------------------------------
+Array: 60, 20, 80, 40, 90, 30, 70, 10
+Fixed at the end: 10
+
+Pass 2:
+------------------------------------------------------------
+Array: 60, 80, 40, 90, 30, 70, 20, 10
+Fixed at the end: 20
+
+Pass 3:
+------------------------------------------------------------
+Array: 80, 60, 90, 40, 70, 30, 20, 10
+Fixed at the end: 30
+
+
+TASK 2: MERGE SORT
+============================================================
+
+Rule:
+Divide the array into smaller parts.
+Sort each part in descending order.
+Merge the parts to get the final sorted array.
+
+Pass 1 - Blocks of 2:
+------------------------------------------------------------
+Array: 60, 20, 80, 10, 90, 40, 70, 30
+
+Pass 2 - Blocks of 4:
+------------------------------------------------------------
+Array: 80, 60, 20, 10, 90, 70, 40, 30
+
+Pass 3 - Blocks of 8:
+------------------------------------------------------------
+Array: 90, 80, 70, 60, 40, 30, 20, 10
+
+
+FINAL SORTED ARRAY
+============================================================
+
+90, 80, 70, 60, 40, 30, 20, 10
+
+
+IMPORTANT POINTS FOR TECHNICAL REVIEW
+============================================================
+
+1. Bubble Sort:
+   - Compares adjacent elements.
+   - Swaps when the left element is smaller.
+   - The smallest element moves to the end in each pass.
+   - Repeats until the array is sorted.
+
+2. Merge Sort:
+   - Uses Divide and Conquer.
+   - Divides the array into smaller subarrays.
+   - Sorts individual subarrays.
+   - Merges them in descending order.
+
+3. Difference:
+   - Bubble Sort uses repeated comparisons and swapping.
+   - Merge Sort uses dividing and merging.
+
+4. Both algorithms produce the same final result.
+
+END OF SET 1 PAPER TRACE
+============================================================

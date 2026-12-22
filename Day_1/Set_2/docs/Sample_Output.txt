@@ -1,0 +1,50 @@
+SET 2 - Transactions loaded: 100000
+
+--- Task 1: Number of comparisons ---
+Binary: best 1, average 15.68946, worst 17
+Linear: best 1, average 50000.5, worst 100000
+
+--- Task 2: Statement of account A1 ---
+Insertion sort:
+  20001 2026-12-20T08:00:01 Merchant1 51.0
+  32001 2026-12-20T11:20:01 Merchant1 12051.0
+  44001 2026-12-20T14:40:01 Merchant1 24051.0
+  56001 2026-12-20T18:00:01 Merchant1 36051.0
+  68001 2026-12-20T21:20:01 Merchant1 48051.0
+  80001 2026-12-21T00:40:01 Merchant1 10051.0
+  92001 2026-12-21T04:00:01 Merchant1 22051.0
+  104001 2026-12-21T07:20:01 Merchant1 34051.0
+  116001 2026-12-21T10:40:01 Merchant1 46051.0
+Merge sort:
+  20001 2026-12-20T08:00:01 Merchant1 51.0
+  32001 2026-12-20T11:20:01 Merchant1 12051.0
+  44001 2026-12-20T14:40:01 Merchant1 24051.0
+  56001 2026-12-20T18:00:01 Merchant1 36051.0
+  68001 2026-12-20T21:20:01 Merchant1 48051.0
+  80001 2026-12-21T00:40:01 Merchant1 10051.0
+  92001 2026-12-21T04:00:01 Merchant1 22051.0
+  104001 2026-12-21T07:20:01 Merchant1 34051.0
+  116001 2026-12-21T10:40:01 Merchant1 46051.0
+Stability, insertion sort (1 stays before 2):
+  3 2026-12-20T09:00:00 Fee 50.0
+  1 2026-12-20T10:00:00 Deposit 1000.0
+  2 2026-12-20T10:00:00 Withdrawal 800.0
+Stability, merge sort (1 stays before 2):
+  3 2026-12-20T09:00:00 Fee 50.0
+  1 2026-12-20T10:00:00 Deposit 1000.0
+  2 2026-12-20T10:00:00 Withdrawal 800.0
+This matters: withdrawal before deposit could show a negative balance.
+
+--- Task 3: Duplicate postings ---
+Duplicates found: 100
+HashMap is used because it finds the matching key directly.
+
+--- Task 4: Queue and Stack ---
+Manual review order: 20001 then 20002
+Balance after adjustments: 5150.0
+Balance after reversing the last one: 5200.0
+
+--- Task 5: Highest and lowest amount ---
+Divide and conquer: highest 50049.0, lowest 51.0
+Brute force: highest 50049.0, lowest 51.0
+Both are O(n). The simple loop has no recursion cost.

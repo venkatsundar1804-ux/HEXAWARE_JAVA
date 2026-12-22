@@ -1,0 +1,24 @@
+SET 3 - Patient records loaded: 20000
+
+--- Task 1: 1,000 look-ups ---
+Linear search time (ms): 45.313841
+Binary search time (ms): 0.304661
+Binary halves the list each step, so it needs about 15 steps only.
+
+--- Task 2: Sorting appointments ---
+Selection sort: swaps 19982, time (ms) 671.564845
+Quick sort: swaps 74824, time (ms) 16.695471
+First patient to be seen: Patient19800, urgency 1
+
+--- Task 3: Double bookings ---
+Double bookings found: 20
+A list scan needs about 200 million checks. HashSet needs about 20,000.
+
+--- Task 4: Token line and history ---
+Calling token 1 then 2
+Last viewed patient: 30002
+
+--- Task 5: Maximum appointments ---
+Dynamic programming: 4
+Greedy by start time: 2 (not the best)
+Greedy by end time: 4 (same as DP)
